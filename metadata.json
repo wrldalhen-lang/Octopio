@@ -1,0 +1,6 @@
+{
+  "name": "Kraken Strike",
+  "description": "Pilot an ocean starship, collect laser and spread weapon power-ups, and blast through waves of octopuses to unlock deeper levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
